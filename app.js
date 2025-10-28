@@ -20,7 +20,7 @@ function gameFlash(btn){
     btn.classList.add("flash");
     setTimeout(function(){
         btn.classList.remove("flash");
-    }, 300);
+    }, 3000);
 
 }
 
@@ -28,7 +28,7 @@ function userFlash(btn){
     btn.classList.add("userFlash");
     setTimeout(function(){
         btn.classList.remove("userFlash");
-    }, 300);
+    }, 3000);
 
 }
 
@@ -58,7 +58,7 @@ function checkAns(indx){
         document.querySelector("body").style.backgroundColor = "red";
         setTimeout(function(){
             document.querySelector("body").style.backgroundColor = "white";
-        }, 200);
+        }, 2000);
         reset();
     }
 
@@ -85,4 +85,5 @@ function reset(){
     gameSeq = [];
     userSeq = [];
     level = 0;
+
 }
